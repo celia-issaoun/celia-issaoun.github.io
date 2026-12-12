@@ -625,6 +625,62 @@ footer {
 
 
 
+/* ==========================================
+   PROJET CAMPUS SANS TABAC
+========================================== */
+
+.project-highlights {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 22px 0;
+}
+
+.project-stat {
+    background: #f0fdfa;
+    border: 1px solid #ccfbf1;
+    border-radius: 12px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.project-stat strong {
+    color: var(--primary-dark);
+    font-size: 23px;
+    font-weight: 750;
+}
+
+.project-stat span {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.project-list {
+    padding-left: 20px;
+    margin: 10px 0 18px;
+}
+
+.project-list li {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.project-card h3 {
+    margin-top: 15px;
+    font-size: 17px;
+}
+
+@media (max-width: 450px) {
+    .project-highlights {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
 /* Affichage des coordonnées */
 
 .contact-detail {
